@@ -1,0 +1,71 @@
+{
+  "name": "github-account-switcher",
+  "displayName": "GitHub Account Switcher: Multiple Git Accounts",
+  "description": "Switch between multiple GitHub accounts in one click. Set the right git user.name, email and push login per folder, per repo or globally. Work and personal accounts, no logout.",
+  "version": "0.5.1",
+  "publisher": "UmarAzhar",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "SCM Providers",
+    "Other"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "githubSwitcher.switch",
+        "title": "GitHub Switcher: Switch Account…"
+      },
+      {
+        "command": "githubSwitcher.where",
+        "title": "GitHub Switcher: Show Where Each Account Is Used"
+      },
+      {
+        "command": "githubSwitcher.add",
+        "title": "GitHub Switcher: Add Account…"
+      }
+    ]
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#3b2fa8",
+    "theme": "dark"
+  },
+  "keywords": [
+    "github",
+    "git",
+    "github account switcher",
+    "multiple github accounts",
+    "switch github account",
+    "git identity",
+    "git user",
+    "git config",
+    "git email",
+    "multiple accounts",
+    "work and personal",
+    "github profile",
+    "account manager",
+    "gh cli",
+    "includeIf",
+    "commit author",
+    "git multi account",
+    "github login",
+    "git credentials",
+    "status bar"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/umariscoding/github-account-switcher.git"
+  },
+  "homepage": "https://github.com/umariscoding/github-account-switcher#readme",
+  "bugs": {
+    "url": "https://github.com/umariscoding/github-account-switcher/issues"
+  },
+  "author": "Umar Azhar"
+}
