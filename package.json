@@ -3,7 +3,7 @@
   "displayName": "GitHub Account Switcher: Multiple Git Accounts",
   "description": "Switch between multiple GitHub accounts in one click. Set the right git user.name, email and push login per folder, per repo or globally. Work and personal accounts, no logout.",
   "version": "0.5.1",
-  "publisher": "UmarAzhar",
+  "publisher": "UmarAzhar235",
   "engines": {
     "vscode": "^1.80.0"
   },
